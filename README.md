@@ -23,3 +23,4 @@ Linux/Mac
 python3 app.py
 ```
 # coffee_ai_bot
+# wiki-bot
